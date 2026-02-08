@@ -1,5 +1,7 @@
 ## Hi there 👋
 [Izrada web stranica Sarajevo](https://zicoding.com/blog/izrada-web-stranica/izrada-web-stranica-sarajevo.html)
+[Šta je SEO?](https://zicoding.com/blog/seo/sta-je-seo.html)
+[SEO optimizacija cijena](https://zicoding.com/blog/seo/seo-optimizacija-cijena.html)
 <!--
 **zicoding-webseo/zicoding-webseo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
